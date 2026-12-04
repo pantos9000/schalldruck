@@ -51,3 +51,5 @@ Klimawandel?
 ---
 
 https://www.was-reimt-sich-auf.de
+
+https://www.reddit.com/r/famoseworte/
