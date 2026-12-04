@@ -1,19 +1,3 @@
-# favs
-
-* salzhandel flotte sole aufs parkett legen
-* stampfen
-* menschliche sprungfedern
-* Da hilft nur noch Druckschalleinsatz!
-* Ganzkörper-Parkettmassage
-* Verdauungstänzchen
-* dr. drum & prof. bass laden wieder ein
-* schneller als der eigene schatten steppen
-* gta 6 hatte leider das pech, kurz vor schalldruck zu erscheinen
-* wummernde naturgewalt / Gezeiten
-* die schwerkraft beleidigen
-* wo gesteppt wird fallen späne
-* wer (den bass) nicht hören will, muss fühlen
-
 # themen
 
 * quantencomputer
@@ -92,6 +76,22 @@ quantum stuff:
 * fersengeld
 * schallutieren
 * verschwörungstheorie: die galaxie ist eine scheibe!
+
+## favouriten
+
+* salzhandel flotte sole aufs parkett legen
+* stampfen
+* menschliche sprungfedern
+* Da hilft nur noch Druckschalleinsatz!
+* Ganzkörper-Parkettmassage
+* Verdauungstänzchen
+* dr. drum & prof. bass laden wieder ein
+* schneller als der eigene schatten steppen
+* gta 6 hatte leider das pech, kurz vor schalldruck zu erscheinen
+* wummernde naturgewalt / Gezeiten
+* die schwerkraft beleidigen
+* wo gesteppt wird fallen späne
+* wer (den bass) nicht hören will, muss fühlen
 
 # random wörter
 
