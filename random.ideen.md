@@ -6,18 +6,6 @@
 * fall der autoindustrie
 * klimawandel
 * zeitreise
-* demokratie
-
-## Demokratie / Politik
-
-* Dieses Jahr habt ihr keine Wahl
-* da kollabiert nicht nur das rentensystem
-* aller bass dem volke
-* die schallmauer muss weg
-* Die Regierung wegpunschen
-* Niemand hat vor hier eine Schallmauer zu errichten.
-* dnb police kein rumstehen
-* bedingungsloser grundton
 
 ## Quantencomputer
 
