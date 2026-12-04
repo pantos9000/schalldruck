@@ -7,10 +7,12 @@
 * Ganzkörper-Parkettmassage
 * Verdauungstänzchen
 * dr. drum & prof. bass laden wieder ein
-* da kollabiert nicht nur das rentensystem
 * schneller als der eigene schatten steppen
 * gta 6 hatte leider das pech, kurz vor schalldruck zu erscheinen
 * wummernde naturgewalt / Gezeiten
+* die schwerkraft beleidigen
+* wo gesteppt wird fallen späne
+* wer (den bass) nicht hören will, muss fühlen
 
 # themen
 
@@ -21,6 +23,17 @@
 * klimawandel
 * zeitreise
 * demokratie
+
+## Demokratie / Politik
+
+* Dieses Jahr habt ihr keine Wahl
+* da kollabiert nicht nur das rentensystem
+* aller bass dem volke
+* die schallmauer muss weg
+* Die Regierung wegpunschen
+* Niemand hat vor hier eine Schallmauer zu errichten.
+* dnb police kein rumstehen
+* bedingungsloser grundton
 
 ## Quantencomputer
 
@@ -43,12 +56,18 @@ quantum stuff:
 * gefangene ionen
 * quantencomputer bringen immer noch kein geld ein
 
+## Klimawandel
+
+* da hilft auch kein sekundenkleber am boden
+* emissionen?
+* 1.5 xy ziel
+* liquid-dnb terminals umgebaut, jetzt nur noch härter
+* tempolimit: nur noch zwischen 160 und 190 bpm auf der autobahn
+* tempolimit und festkleben ok, aber nicht auf der tanzfläche
 
 
 # random ideen
 
-* aller bass dem volke
-* die schwerkraft beleidigen
 * kuriose choreos
 * über 78 mio. menschen in deutschland verstehen kein Drum&Bass. Schreib dich nicht ab, lern steppen und ...!
 * infraschall
@@ -56,20 +75,14 @@ quantum stuff:
 * Schallgehärtetem Körper
 * Mit Dreiwetterschall
 * schallmauer besonders dick
-* die schallmauer muss weg
 * schalldruck, die brandung ohne fels
 * Bass-Investoren / Schallholder / Akustik-Aktionär
 * wo drückt der schuh -> auf die tanzfläche
-* wo gesteppt wird fallen späne
 * Qualitäts Druckerzeugnisse
 * Basswünschelrute
-* Die Regierung wegpunschen
-* Niemand hat vor hier eine Schallmauer zu errichten.
 * Schallzentrale
 * Günther Bass, Basstrommel
-* wer (den bass) nicht hören will, muss fühlen
 * sich die basskante geben
-* dnb police no standing on the dancefloor
 * spieglein spieglein an der wand, wer hat die größte anlage im ganzen land? -> Schalldruck
 * Der Bass-Fänger von Hameln
 * diesseits des Jungles
@@ -77,17 +90,8 @@ quantum stuff:
 * bassface
 * omi wohnt tief im jungle, weil sie sich wegen gentrifizierung nichts anderes leisten kann
 * fersengeld
-* bedingungsloser grundton
 * schallutieren
 * verschwörungstheorie: die galaxie ist eine scheibe!
-
-Klimawandel?
-* da hilft auch kein sekundenkleber am boden
-* emissionen?
-* 1.5 xy ziel
-* liquid-dnb terminals umgebaut, jetzt nur noch härter
-* tempolimit: nur noch zwischen 160 und 190 bpm auf der autobahn
-* tempolimit und festkleben ok, aber nicht auf der tanzfläche
 
 # random wörter
 
