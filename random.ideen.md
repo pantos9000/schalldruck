@@ -6,6 +6,11 @@
 * Da hilft nur noch Druckschalleinsatz!
 * Ganzkörper-Parkettmassage
 * Verdauungstänzchen
+* dr. drum & prof. bass laden wieder ein
+* da kollabiert nicht nur das rentensystem
+* schneller als der eigene schatten steppen
+* gta 6 hatte leider das pech, kurz vor schalldruck zu erscheinen
+* wummernde naturgewalt / Gezeiten
 
 # themen
 
@@ -16,6 +21,29 @@
 * klimawandel
 * zeitreise
 * demokratie
+
+## Quantencomputer
+
+* füße mit dem boden verschränken
+* werde teil der wellengleichung des basses
+* bose einstein kondensat -> doppelt so viel bass
+* geld der investoren verliert seine teilcheneigenschaft
+* wegen unserer Anlage weltweit alle quantencomputer aus der kohärenz geworfen
+* werden nicht nur primzahlen zerlegt
+* da kollabiert nicht nur die wellenfunktion
+* cherenkow-bass
+* epileptische kurven
+* ki ist das neue blockchain, blockchain ist das neue quantum computing,
+
+quantum stuff:
+* bloch sphere
+* grover
+* shor
+* welle teilchen dualismus
+* gefangene ionen
+* quantencomputer bringen immer noch kein geld ein
+
+
 
 # random ideen
 
