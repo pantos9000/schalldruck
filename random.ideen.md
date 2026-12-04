@@ -1,10 +1,25 @@
-favs:
+# favs
+
 * salzhandel flotte sole aufs parkett legen
 * stampfen
 * menschliche sprungfedern
 * Da hilft nur noch Druckschalleinsatz!
 * Ganzkörper-Parkettmassage
+* Verdauungstänzchen
 
+# themen
+
+* quantencomputer
+* gta 6 & gpu
+* infrastruktur / DB
+* fall der autoindustrie
+* klimawandel
+* zeitreise
+* demokratie
+
+# random ideen
+
+* aller bass dem volke
 * die schwerkraft beleidigen
 * kuriose choreos
 * über 78 mio. menschen in deutschland verstehen kein Drum&Bass. Schreib dich nicht ab, lern steppen und ...!
@@ -20,7 +35,6 @@ favs:
 * wo gesteppt wird fallen späne
 * Qualitäts Druckerzeugnisse
 * Basswünschelrute
-* Verdauungstänzchen
 * Die Regierung wegpunschen
 * Niemand hat vor hier eine Schallmauer zu errichten.
 * Schallzentrale
@@ -37,18 +51,22 @@ favs:
 * fersengeld
 * bedingungsloser grundton
 * schallutieren
-
-Thema: Bahn, Quantencomputer, Stadtbild, Shutdown, Tariffs
+* verschwörungstheorie: die galaxie ist eine scheibe!
 
 Klimawandel?
 * da hilft auch kein sekundenkleber am boden
 * emissionen?
 * 1.5 xy ziel
 * liquid-dnb terminals umgebaut, jetzt nur noch härter
-* tempolimit: nur noch zwischen 160 und 190 bpm
+* tempolimit: nur noch zwischen 160 und 190 bpm auf der autobahn
 * tempolimit und festkleben ok, aber nicht auf der tanzfläche
 
----
+# random wörter
+
+* Drolerie
+* degustation
+
+# links
 
 https://www.was-reimt-sich-auf.de
 
