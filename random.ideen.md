@@ -91,3 +91,5 @@ quantum stuff:
 https://www.was-reimt-sich-auf.de
 
 https://www.reddit.com/r/famoseworte/
+
+https://thepulse.org/de/jugendsprache-woerterbuch-slang/
