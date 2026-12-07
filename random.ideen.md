@@ -64,6 +64,15 @@ quantum stuff:
 * fersengeld
 * schallutieren
 * verschwörungstheorie: die galaxie ist eine scheibe!
+* dnb police kein rumstehen
+* deep bass state
+* sich auf der Tanzfläche uninspiriert die Beine in den Bauch stehen
+* Frequenzfrevel
+* Kumpelbumser
+* Chefgrüßer
+* Fußball-Club "Bündnis strammer Wadenknecht" machen Rückzieher
+* niemand hat die absicht, eine schallmauer zu errichten
+* menschenverachtender bass
 
 ## favouriten
 
